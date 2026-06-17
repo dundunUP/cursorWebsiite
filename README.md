@@ -48,6 +48,16 @@ I stumbled on Neal Agarwal's Cursor Camp one afternoon and couldn't stop thinkin
 
 Three months and 6,000 lines of TypeScript later, here it is.
 
+## Screenshots
+
+| | | |
+|:---:|:---:|:---:|
+| ![Enter Camp](public/image.png) | ![Campground](public/image1.png) | ![DJ Stage](public/image2.png) |
+| *Enter Camp screen* | *Campground overview* | *DJ stage area* |
+| ![Soccer Field](public/image4.png) | ![House Interior](public/image5.png) | ![Beach](public/image6.png) |
+| *Soccer field* | *House interior* | *Ocean beach* |
+| ![Watch TV](public/image7.png) | ![Gym](public/image8.png) | ![Campfire](public/image3.png) |
+| *Watching TV* | *Gym area* | *Campfire at night* |
 
 ## Credits
 
