@@ -8,6 +8,17 @@ An interactive browser companion for [Neal.fun's Cursor Camp](https://neal.fun) 
 
 A fan-made sandbox world where 55 AI campers wander around a procedurally-generated campground. Dynamic weather, spatial audio, hidden secrets — all running in your browser at 60fps.
 
+## Game Assets
+
+| | | |
+|:---:|:---:|:---:|
+| ![Enter Camp](public/image.png) | ![Campground](public/image1.png) | ![DJ Stage](public/image2.png) |
+| *Enter Camp screen* | *Campground overview* | *DJ stage area* |
+| ![Soccer Field](public/image4.png) | ![House Interior](public/image5.png) | ![Beach](public/image6.png) |
+| *Soccer field* | *House interior* | *Ocean beach* |
+| ![Watch TV](public/image7.png) | ![Gym](public/image8.png) | ![Campfire](public/image3.png) |
+| *Watching TV* | *Gym area* | *Campfire at night* |
+
 ## Features
 
 - **55 AI campers** with a 5-phase movement state machine (idle → accelerate → cruise → decelerate → overshoot)
@@ -47,17 +58,6 @@ Camera uses a dead-zone system: only pans when cursor reaches screen edges, givi
 I stumbled on Neal Agarwal's Cursor Camp one afternoon and couldn't stop thinking about it. It's a tiny ambient experience — dozens of cursors wandering a campground, no goals, no signup. I wanted to build a version that felt like a place you could return to.
 
 Three months and 6,000 lines of TypeScript later, here it is.
-
-## Screenshots
-
-| | | |
-|:---:|:---:|:---:|
-| ![Enter Camp](public/image.png) | ![Campground](public/image1.png) | ![DJ Stage](public/image2.png) |
-| *Enter Camp screen* | *Campground overview* | *DJ stage area* |
-| ![Soccer Field](public/image4.png) | ![House Interior](public/image5.png) | ![Beach](public/image6.png) |
-| *Soccer field* | *House interior* | *Ocean beach* |
-| ![Watch TV](public/image7.png) | ![Gym](public/image8.png) | ![Campfire](public/image3.png) |
-| *Watching TV* | *Gym area* | *Campfire at night* |
 
 ## Credits
 
